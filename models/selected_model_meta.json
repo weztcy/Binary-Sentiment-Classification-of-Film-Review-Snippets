@@ -1,0 +1,147 @@
+{
+  "model_name": "tfidf_word_char_linearsvc_c1.0",
+  "family": "word_char_tfidf_linearsvc",
+  "complexity_rank": 2,
+  "params": {
+    "word_ngram_range": [
+      1,
+      2
+    ],
+    "word_min_df": 2,
+    "char_analyzer": "char_wb",
+    "char_ngram_range": [
+      3,
+      5
+    ],
+    "char_min_df": 3,
+    "sublinear_tf": true,
+    "C": 1.0,
+    "max_iter": 3000,
+    "random_state": 42
+  },
+  "label_order": [
+    "negative",
+    "positive"
+  ],
+  "id_to_label": {
+    "0": "negative",
+    "1": "positive"
+  },
+  "classes_": [
+    0,
+    1
+  ],
+  "score_type": "margin",
+  "threshold": 0.0,
+  "split_list_id": "9f827c9ed412cabc",
+  "seed": 42,
+  "preprocessing": {
+    "preprocessor": "NFKC, curly-quote normalization, lowercasing, whitespace cleanup, PTB/joined contraction unification",
+    "token_pattern": "(?u)(?:n't|'[a-z]+|[a-z0-9]+(?:[-'][a-z0-9]+)*|[!?])",
+    "stopwords_removed": false,
+    "preserves_negations": [
+      "not",
+      "n't",
+      "never",
+      "no",
+      "neither",
+      "nor",
+      "nothing"
+    ],
+    "preserves_sentiment_punctuation": [
+      "!",
+      "?"
+    ],
+    "probe_examples": [
+      {
+        "input": "This movie isn't good!",
+        "preprocessed": "this movie is n't good !",
+        "tokens": [
+          "this",
+          "movie",
+          "is",
+          "n't",
+          "good",
+          "!"
+        ]
+      },
+      {
+        "input": "This movie is n't good !",
+        "preprocessed": "this movie is n't good !",
+        "tokens": [
+          "this",
+          "movie",
+          "is",
+          "n't",
+          "good",
+          "!"
+        ]
+      },
+      {
+        "input": "It's not boring, though it won't amaze everyone?",
+        "preprocessed": "it 's not boring, though it will n't amaze everyone ?",
+        "tokens": [
+          "it",
+          "'s",
+          "not",
+          "boring",
+          "though",
+          "it",
+          "will",
+          "n't",
+          "amaze",
+          "everyone",
+          "?"
+        ]
+      },
+      {
+        "input": "They ca n't generate enough heat.",
+        "preprocessed": "they can n't generate enough heat.",
+        "tokens": [
+          "they",
+          "can",
+          "n't",
+          "generate",
+          "enough",
+          "heat"
+        ]
+      },
+      {
+        "input": "They can't generate enough heat.",
+        "preprocessed": "they can n't generate enough heat.",
+        "tokens": [
+          "they",
+          "can",
+          "n't",
+          "generate",
+          "enough",
+          "heat"
+        ]
+      }
+    ]
+  },
+  "tune_metrics": {
+    "model_name": "tfidf_word_char_linearsvc_c1.0",
+    "family": "word_char_tfidf_linearsvc",
+    "is_baseline": false,
+    "complexity_rank": 2,
+    "params": "{\"C\": 1.0, \"char_analyzer\": \"char_wb\", \"char_min_df\": 3, \"char_ngram_range\": [3, 5], \"max_iter\": 3000, \"random_state\": 42, \"sublinear_tf\": true, \"word_min_df\": 2, \"word_ngram_range\": [1, 2]}",
+    "n_fit": 60275,
+    "n_tune": 6698,
+    "seed": 42,
+    "duration_sec": 16.2543,
+    "vocab_size": 132993,
+    "score_type": "margin",
+    "tune_macro_f1": 0.9323,
+    "tune_macro_f1_raw": 0.932337,
+    "tune_accuracy": 0.9331,
+    "tune_precision_neg": 0.9174,
+    "tune_recall_neg": 0.9329,
+    "tune_f1_neg": 0.9251,
+    "tune_precision_pos": 0.946,
+    "tune_recall_pos": 0.9333,
+    "tune_f1_pos": 0.9396,
+    "status": "success",
+    "warnings": "none"
+  }
+}

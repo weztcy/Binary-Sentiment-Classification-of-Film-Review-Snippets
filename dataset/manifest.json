@@ -1,0 +1,23 @@
+{
+  "spec": {
+    "repo": "stanfordnlp/sst2",
+    "config": null,
+    "folder": "01_sentiment",
+    "splits": [
+      "train",
+      "validation",
+      "test"
+    ],
+    "columns": [
+      "sentence",
+      "label"
+    ]
+  },
+  "revision": "8d51e7e4887a4caaa95b3fbebbf53c0490b58bbb",
+  "rows": {
+    "train": 67349,
+    "validation": 872,
+    "test": 1821
+  },
+  "downloaded_at_utc": "2026-12-04T01:57:57.933997+00:00"
+}

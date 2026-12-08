@@ -1,0 +1,6 @@
+{"sentence": "The film starts slowly but ends beautifully.", "label_id": 1, "label": "positive", "score": 0.189729, "score_type": "margin", "positive_score": 0.189729}
+{"sentence": "A breathtaking visual feast with unforgettable performances!", "label_id": 1, "label": "positive", "score": 2.010392, "score_type": "margin", "positive_score": 2.010392}
+{"sentence": "This sequel isn't funny, isn't scary, and wastes a talented cast.", "label_id": 0, "label": "negative", "score": 1.763291, "score_type": "margin", "positive_score": -1.763291}
+{"sentence": "I would never recommend this dull and disjointed mess.", "label_id": 0, "label": "negative", "score": 1.821939, "score_type": "margin", "positive_score": -1.821939}
+{"sentence": "Despite a few clumsy scenes, the heart and humor shine through.", "label_id": 1, "label": "positive", "score": 0.60309, "score_type": "margin", "positive_score": 0.60309}
+{"sentence": "Not terrible, just painfully forgettable from start to finish.", "label_id": 0, "label": "negative", "score": 2.194914, "score_type": "margin", "positive_score": -2.194914}

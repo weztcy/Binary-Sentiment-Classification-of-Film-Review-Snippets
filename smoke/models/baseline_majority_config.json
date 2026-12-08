@@ -1,0 +1,15 @@
+{
+  "model_name": "majority_baseline",
+  "family": "majority_class",
+  "params": {
+    "strategy": "most_frequent"
+  },
+  "learned_majority_label_id": 1,
+  "learned_majority_label": "positive",
+  "class_priors": {
+    "negative": 0.443333,
+    "positive": 0.556667
+  },
+  "split_list_id": "b52cb46dfe47b4b7",
+  "seed": 42
+}

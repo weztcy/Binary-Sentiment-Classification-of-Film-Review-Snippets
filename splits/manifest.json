@@ -1,0 +1,21 @@
+{
+  "split_list_id": "9f827c9ed412cabc",
+  "seed": 42,
+  "dataset_repo": "stanfordnlp/sst2",
+  "dataset_revision": "8d51e7e4887a4caaa95b3fbebbf53c0490b58bbb",
+  "is_subset": false,
+  "role_counts": {
+    "fit": 60275,
+    "tune": 6698,
+    "final_labeled": 872,
+    "predict_only": 1821,
+    "excluded": 376
+  },
+  "exclusion_counts": {
+    "duplicate_in_train": 366,
+    "conflicting_label_group": 10
+  },
+  "subset_info": {
+    "is_subset": false
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "split_list_id": "9f827c9ed412cabc",
+  "seed": 42,
+  "selection_metric": "tune_macro_f1",
+  "reported_precision_decimals": 4,
+  "tie_breaker_rule": "Choose highest tune macro-F1 rounded to 4 decimals; if tied at reported precision, choose lower pipeline complexity_rank.",
+  "baseline_model_name": "majority_baseline",
+  "baseline_learned_majority_label": "positive",
+  "baseline_tune_macro_f1": 0.3579,
+  "selected_model_name": "tfidf_word_char_linearsvc_c1.0",
+  "selected_tune_macro_f1": 0.9323,
+  "selected_tune_accuracy": 0.9331,
+  "selected_params": {
+    "word_ngram_range": [
+      1,
+      2
+    ],
+    "word_min_df": 2,
+    "char_analyzer": "char_wb",
+    "char_ngram_range": [
+      3,
+      5
+    ],
+    "char_min_df": 3,
+    "sublinear_tf": true,
+    "C": 1.0,
+    "max_iter": 3000,
+    "random_state": 42
+  },
+  "selection_rationale": "Selected tfidf_word_char_linearsvc_c1.0 with tune macro-F1=0.9323 (accuracy=0.9331), beating majority baseline majority_baseline (macro-F1=0.3579).",
+  "candidate_ranking": [
+    {
+      "rank": 1,
+      "model_name": "tfidf_word_char_linearsvc_c1.0",
+      "family": "word_char_tfidf_linearsvc",
+      "complexity_rank": 2,
+      "tune_macro_f1": 0.9323,
+      "tune_accuracy": 0.9331,
+      "vocab_size": 132993,
+      "duration_sec": 16.2543
+    },
+    {
+      "rank": 2,
+      "model_name": "tfidf_word_char_linearsvc_c0.5",
+      "family": "word_char_tfidf_linearsvc",
+      "complexity_rank": 2,
+      "tune_macro_f1": 0.9319,
+      "tune_accuracy": 0.9327,
+      "vocab_size": 132993,
+      "duration_sec": 17.5755
+    },
+    {
+      "rank": 3,
+      "model_name": "tfidf_word_char_logreg_c2.0",
+      "family": "word_char_tfidf_logreg",
+      "complexity_rank": 2,
+      "tune_macro_f1": 0.9241,
+      "tune_accuracy": 0.9251,
+      "vocab_size": 132993,
+      "duration_sec": 19.9629
+    },
+    {
+      "rank": 4,
+      "model_name": "tfidf_word_logreg_c2.0",
+      "family": "word_tfidf_logreg",
+      "complexity_rank": 1,
+      "tune_macro_f1": 0.9201,
+      "tune_accuracy": 0.9212,
+      "vocab_size": 73052,
+      "duration_sec": 6.2592
+    },
+    {
+      "rank": 5,
+      "model_name": "tfidf_word_logreg_c0.5",
+      "family": "word_tfidf_logreg",
+      "complexity_rank": 1,
+      "tune_macro_f1": 0.8935,
+      "tune_accuracy": 0.8956,
+      "vocab_size": 73052,
+      "duration_sec": 6.2103
+    }
+  ]
+}

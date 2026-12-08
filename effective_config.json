@@ -1,0 +1,157 @@
+{
+  "project": "Binary Sentiment Classification of Film Review Snippets",
+  "dataset": {
+    "repo": "stanfordnlp/sst2",
+    "revision": "8d51e7e4887a4caaa95b3fbebbf53c0490b58bbb",
+    "split_list_id": "9f827c9ed412cabc",
+    "split_seed": 42,
+    "is_subset": false,
+    "subset_info": {
+      "is_subset": false
+    },
+    "role_counts": {
+      "fit": 60275,
+      "tune": 6698,
+      "final_labeled": 872,
+      "predict_only": 1821,
+      "excluded": 376
+    },
+    "label_order": [
+      "negative",
+      "positive"
+    ]
+  },
+  "training_seed": 42,
+  "preprocessing": {
+    "preprocessor": "NFKC, curly-quote normalization, lowercasing, whitespace cleanup, PTB/joined contraction unification",
+    "token_pattern": "(?u)(?:n't|'[a-z]+|[a-z0-9]+(?:[-'][a-z0-9]+)*|[!?])",
+    "stopwords_removed": false,
+    "preserves_negations": [
+      "not",
+      "n't",
+      "never",
+      "no",
+      "neither",
+      "nor",
+      "nothing"
+    ],
+    "preserves_sentiment_punctuation": [
+      "!",
+      "?"
+    ],
+    "probe_examples": [
+      {
+        "input": "This movie isn't good!",
+        "preprocessed": "this movie is n't good !",
+        "tokens": [
+          "this",
+          "movie",
+          "is",
+          "n't",
+          "good",
+          "!"
+        ]
+      },
+      {
+        "input": "This movie is n't good !",
+        "preprocessed": "this movie is n't good !",
+        "tokens": [
+          "this",
+          "movie",
+          "is",
+          "n't",
+          "good",
+          "!"
+        ]
+      },
+      {
+        "input": "It's not boring, though it won't amaze everyone?",
+        "preprocessed": "it 's not boring, though it will n't amaze everyone ?",
+        "tokens": [
+          "it",
+          "'s",
+          "not",
+          "boring",
+          "though",
+          "it",
+          "will",
+          "n't",
+          "amaze",
+          "everyone",
+          "?"
+        ]
+      },
+      {
+        "input": "They ca n't generate enough heat.",
+        "preprocessed": "they can n't generate enough heat.",
+        "tokens": [
+          "they",
+          "can",
+          "n't",
+          "generate",
+          "enough",
+          "heat"
+        ]
+      },
+      {
+        "input": "They can't generate enough heat.",
+        "preprocessed": "they can n't generate enough heat.",
+        "tokens": [
+          "they",
+          "can",
+          "n't",
+          "generate",
+          "enough",
+          "heat"
+        ]
+      }
+    ]
+  },
+  "baseline_model": {
+    "model_name": "majority_baseline",
+    "family": "majority_class",
+    "params": {
+      "strategy": "most_frequent"
+    },
+    "learned_majority_label_id": 1,
+    "learned_majority_label": "positive",
+    "class_priors": {
+      "negative": 0.442605,
+      "positive": 0.557395
+    },
+    "split_list_id": "9f827c9ed412cabc",
+    "seed": 42
+  },
+  "selected_model": {
+    "model_name": "tfidf_word_char_linearsvc_c1.0",
+    "family": "word_char_tfidf_linearsvc",
+    "params": {
+      "word_ngram_range": [
+        1,
+        2
+      ],
+      "word_min_df": 2,
+      "char_analyzer": "char_wb",
+      "char_ngram_range": [
+        3,
+        5
+      ],
+      "char_min_df": 3,
+      "sublinear_tf": true,
+      "C": 1.0,
+      "max_iter": 3000,
+      "random_state": 42
+    },
+    "score_type": "margin",
+    "threshold": 0.0
+  },
+  "environment": {
+    "python_version": "3.15.2",
+    "python_executable": "C:\\Users\\Dimas\\Downloads\\nlp\\nlp_projects\\dataset\\Binary Sentiment Classification of Film Review Snippets\\.venv\\Scripts\\python.exe",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "processor": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+    "cpu_count_logical": 16,
+    "compute_device": "cpu",
+    "total_ram_gb": 15.86
+  }
+}

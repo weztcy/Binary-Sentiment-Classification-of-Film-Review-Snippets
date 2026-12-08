@@ -1,0 +1,433 @@
+{
+  "dataset_source": {
+    "repo": "stanfordnlp/sst2",
+    "config": null,
+    "folder": "01_sentiment",
+    "revision": "8d51e7e4887a4caaa95b3fbebbf53c0490b58bbb",
+    "downloaded_at_utc": "2026-12-04T01:57:57.933997+00:00",
+    "label_names": [
+      "negative",
+      "positive"
+    ],
+    "label_to_id": {
+      "negative": 0,
+      "positive": 1
+    },
+    "id_to_label": {
+      "0": "negative",
+      "1": "positive"
+    },
+    "splits_metadata": {
+      "train": {
+        "num_rows": 67349,
+        "columns": [
+          "idx",
+          "sentence",
+          "label"
+        ],
+        "features": {
+          "idx": "Value('int32')",
+          "sentence": "Value('string')",
+          "label": "ClassLabel(names=['negative', 'positive'])"
+        },
+        "dataset_name": "sst2",
+        "config_name": "default"
+      },
+      "validation": {
+        "num_rows": 872,
+        "columns": [
+          "idx",
+          "sentence",
+          "label"
+        ],
+        "features": {
+          "idx": "Value('int32')",
+          "sentence": "Value('string')",
+          "label": "ClassLabel(names=['negative', 'positive'])"
+        },
+        "dataset_name": "sst2",
+        "config_name": "default"
+      },
+      "test": {
+        "num_rows": 1821,
+        "columns": [
+          "idx",
+          "sentence",
+          "label"
+        ],
+        "features": {
+          "idx": "Value('int32')",
+          "sentence": "Value('string')",
+          "label": "ClassLabel(names=['negative', 'positive'])"
+        },
+        "dataset_name": "sst2",
+        "config_name": "default"
+      }
+    }
+  },
+  "seed": 42,
+  "split_list_id": "9f827c9ed412cabc",
+  "normalization_for_audit": "Unicode NFKC, casefold, whitespace collapse",
+  "raw_split_audit": {
+    "train": {
+      "split": "train",
+      "num_rows": 67349,
+      "empty_text_count": 0,
+      "label_value_counts": {
+        "0": 29780,
+        "1": 37569
+      },
+      "class_distribution": {
+        "negative": 29780,
+        "positive": 37569
+      },
+      "unlabeled_minus_one_count": 0,
+      "unique_normalized_keys": 66978,
+      "duplicate_group_count": 371,
+      "extra_duplicate_rows": 371,
+      "conflicting_label_group_count": 5,
+      "conflicting_label_row_count": 10,
+      "conflicting_label_groups": [
+        {
+          "normalized_key": "laughably",
+          "row_indices": [
+            1433,
+            54844
+          ],
+          "example_ids": [
+            1433,
+            54844
+          ],
+          "labels": [
+            0,
+            1
+          ]
+        },
+        {
+          "normalized_key": "the only reason",
+          "row_indices": [
+            8493,
+            66327
+          ],
+          "example_ids": [
+            8493,
+            66327
+          ],
+          "labels": [
+            1,
+            0
+          ]
+        },
+        {
+          "normalized_key": "excruciatingly",
+          "row_indices": [
+            10928,
+            30663
+          ],
+          "example_ids": [
+            10928,
+            30663
+          ],
+          "labels": [
+            0,
+            1
+          ]
+        },
+        {
+          "normalized_key": "sleeper",
+          "row_indices": [
+            18521,
+            38655
+          ],
+          "example_ids": [
+            18521,
+            38655
+          ],
+          "labels": [
+            0,
+            1
+          ]
+        },
+        {
+          "normalized_key": "sillier",
+          "row_indices": [
+            38764,
+            42877
+          ],
+          "example_ids": [
+            38764,
+            42877
+          ],
+          "labels": [
+            0,
+            1
+          ]
+        }
+      ],
+      "word_length_stats": {
+        "count": 67349,
+        "min": 1,
+        "p25": 3.0,
+        "median": 7.0,
+        "mean": 9.41,
+        "p75": 13.0,
+        "p90": 21.0,
+        "p95": 26.0,
+        "max": 52
+      }
+    },
+    "validation": {
+      "split": "validation",
+      "num_rows": 872,
+      "empty_text_count": 0,
+      "label_value_counts": {
+        "0": 428,
+        "1": 444
+      },
+      "class_distribution": {
+        "negative": 428,
+        "positive": 444
+      },
+      "unlabeled_minus_one_count": 0,
+      "unique_normalized_keys": 872,
+      "duplicate_group_count": 0,
+      "extra_duplicate_rows": 0,
+      "conflicting_label_group_count": 0,
+      "conflicting_label_row_count": 0,
+      "conflicting_label_groups": [],
+      "word_length_stats": {
+        "count": 872,
+        "min": 2,
+        "p25": 13.0,
+        "median": 19.0,
+        "mean": 19.55,
+        "p75": 26.0,
+        "p90": 31.9,
+        "p95": 34.45,
+        "max": 47
+      }
+    },
+    "test": {
+      "split": "test",
+      "num_rows": 1821,
+      "empty_text_count": 0,
+      "label_value_counts": {
+        "-1": 1821
+      },
+      "class_distribution": {
+        "negative": 0,
+        "positive": 0
+      },
+      "unlabeled_minus_one_count": 1821,
+      "unique_normalized_keys": 1821,
+      "duplicate_group_count": 0,
+      "extra_duplicate_rows": 0,
+      "conflicting_label_group_count": 0,
+      "conflicting_label_row_count": 0,
+      "conflicting_label_groups": [],
+      "word_length_stats": {
+        "count": 1821,
+        "min": 2,
+        "p25": 12.0,
+        "median": 18.0,
+        "mean": 19.23,
+        "p75": 25.0,
+        "p90": 31.0,
+        "p95": 35.0,
+        "max": 56
+      }
+    }
+  },
+  "pairwise_overlap": {
+    "train__validation": {
+      "unique_shared_keys": 0,
+      "train_rows_affected": 0,
+      "validation_rows_affected": 0,
+      "examples": []
+    },
+    "train__test": {
+      "unique_shared_keys": 2,
+      "train_rows_affected": 2,
+      "test_rows_affected": 2,
+      "examples": [
+        {
+          "normalized_key": "no . .",
+          "train_indices": [
+            3577
+          ],
+          "test_indices": [
+            1256
+          ],
+          "train_labels": [
+            0
+          ],
+          "test_labels": [
+            -1
+          ]
+        },
+        {
+          "normalized_key": "what 's next ?",
+          "train_indices": [
+            26224
+          ],
+          "test_indices": [
+            986
+          ],
+          "train_labels": [
+            1
+          ],
+          "test_labels": [
+            -1
+          ]
+        }
+      ]
+    },
+    "validation__test": {
+      "unique_shared_keys": 0,
+      "validation_rows_affected": 0,
+      "test_rows_affected": 0,
+      "examples": []
+    }
+  },
+  "length_shift_train_vs_validation": {
+    "train_median_words": 7.0,
+    "validation_median_words": 19.0,
+    "median_diff_val_minus_train": 12.0,
+    "median_ratio_val_over_train": 2.71,
+    "train_p95_words": 26.0,
+    "validation_p95_words": 34.45
+  },
+  "filtering_rules": [
+    "Keep all valid official validation rows as final_labeled.",
+    "Keep all official test rows as predict_only (labels are -1).",
+    "Remove from train any normalized key appearing in official validation.",
+    "Remove from train all rows belonging to conflicting-label groups.",
+    "For consistent duplicate groups in train, retain the single row with smallest original row_index and exclude remaining duplicates.",
+    "Split remaining clean train rows 90/10 into fit and tune using StratifiedShuffleSplit with fixed seed."
+  ],
+  "exclusion_counts": {
+    "duplicate_in_train": 366,
+    "conflicting_label_group": 10
+  },
+  "post_filter_roles": {
+    "fit": {
+      "count": 60275,
+      "class_distribution": {
+        "negative": 26678,
+        "positive": 33597
+      },
+      "unlabeled_minus_one_count": 0,
+      "word_length_stats": {
+        "count": 60275,
+        "min": 1,
+        "p25": 3.0,
+        "median": 7.0,
+        "mean": 9.44,
+        "p75": 13.0,
+        "p90": 21.0,
+        "p95": 26.0,
+        "max": 52
+      }
+    },
+    "tune": {
+      "count": 6698,
+      "class_distribution": {
+        "negative": 2965,
+        "positive": 3733
+      },
+      "unlabeled_minus_one_count": 0,
+      "word_length_stats": {
+        "count": 6698,
+        "min": 1,
+        "p25": 3.0,
+        "median": 7.0,
+        "mean": 9.57,
+        "p75": 14.0,
+        "p90": 21.0,
+        "p95": 26.0,
+        "max": 49
+      }
+    },
+    "final_labeled": {
+      "count": 872,
+      "class_distribution": {
+        "negative": 428,
+        "positive": 444
+      },
+      "unlabeled_minus_one_count": 0,
+      "word_length_stats": {
+        "count": 872,
+        "min": 2,
+        "p25": 13.0,
+        "median": 19.0,
+        "mean": 19.55,
+        "p75": 26.0,
+        "p90": 31.9,
+        "p95": 34.45,
+        "max": 47
+      }
+    },
+    "predict_only": {
+      "count": 1821,
+      "class_distribution": null,
+      "unlabeled_minus_one_count": 1821,
+      "word_length_stats": {
+        "count": 1821,
+        "min": 2,
+        "p25": 12.0,
+        "median": 18.0,
+        "mean": 19.23,
+        "p75": 25.0,
+        "p90": 31.0,
+        "p95": 35.0,
+        "max": 56
+      }
+    },
+    "excluded": {
+      "count": 376,
+      "class_distribution": null,
+      "unlabeled_minus_one_count": 0,
+      "word_length_stats": {
+        "count": 376,
+        "min": 1,
+        "p25": 1.0,
+        "median": 1.0,
+        "mean": 1.44,
+        "p75": 2.0,
+        "p90": 2.0,
+        "p95": 3.0,
+        "max": 7
+      }
+    }
+  },
+  "fit_derived_length_buckets": [
+    {
+      "name": "1-3 words (Q1)",
+      "min_words": 1,
+      "max_words": 3
+    },
+    {
+      "name": "4-7 words (Q2)",
+      "min_words": 4,
+      "max_words": 7
+    },
+    {
+      "name": "8-13 words (Q3)",
+      "min_words": 8,
+      "max_words": 13
+    },
+    {
+      "name": "14+ words (Q4)",
+      "min_words": 14,
+      "max_words": null
+    }
+  ],
+  "subset_info": {
+    "is_subset": false
+  },
+  "leakage_checks": {
+    "fit_tune_vs_final_labeled_overlap_keys": 0,
+    "fit_vs_tune_overlap_keys": 0,
+    "train_vs_official_test_overlap_note": "2 normalized keys overlap between raw train and official test; retained in train per protocol and noted when interpreting official test predictions."
+  }
+}

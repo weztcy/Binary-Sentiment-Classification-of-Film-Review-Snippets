@@ -1,0 +1,451 @@
+{
+  "evaluation_split": "final_labeled (official SST-2 validation)",
+  "split_list_id": "b52cb46dfe47b4b7",
+  "is_subset": true,
+  "rounding_rule": "4 decimal places for metrics and ratios; 2 decimal places for percentages",
+  "units": "Macro-F1, accuracy, precision, recall, F1 in [0, 1]; support in row counts",
+  "label_order": [
+    "negative",
+    "positive"
+  ],
+  "selected_model": {
+    "model_name": "tfidf_word_logreg_c2.0",
+    "tune_macro_f1": 0.6703,
+    "final_labeled": {
+      "support_total": 120,
+      "macro_f1": 0.584,
+      "accuracy": 0.6083,
+      "per_class": {
+        "negative": {
+          "precision": 0.6875,
+          "recall": 0.3729,
+          "f1": 0.4835,
+          "support": 59
+        },
+        "positive": {
+          "precision": 0.5795,
+          "recall": 0.8361,
+          "f1": 0.6846,
+          "support": 61
+        }
+      },
+      "confusion_matrix": {
+        "label_order": [
+          "negative",
+          "positive"
+        ],
+        "counts": [
+          [
+            22,
+            37
+          ],
+          [
+            10,
+            51
+          ]
+        ],
+        "row_percentages": [
+          [
+            37.29,
+            62.71
+          ],
+          [
+            16.39,
+            83.61
+          ]
+        ]
+      }
+    }
+  },
+  "baseline_model": {
+    "model_name": "majority_baseline",
+    "learned_majority_label": "positive",
+    "tune_macro_f1": 0.3583,
+    "final_labeled": {
+      "support_total": 120,
+      "macro_f1": 0.337,
+      "accuracy": 0.5083,
+      "per_class": {
+        "negative": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 59
+        },
+        "positive": {
+          "precision": 0.5083,
+          "recall": 1.0,
+          "f1": 0.674,
+          "support": 61
+        }
+      },
+      "confusion_matrix": {
+        "label_order": [
+          "negative",
+          "positive"
+        ],
+        "counts": [
+          [
+            0,
+            59
+          ],
+          [
+            0,
+            61
+          ]
+        ],
+        "row_percentages": [
+          [
+            0.0,
+            100.0
+          ],
+          [
+            0.0,
+            100.0
+          ]
+        ]
+      }
+    }
+  },
+  "delta_selected_minus_baseline": {
+    "macro_f1": 0.247,
+    "accuracy": 0.1
+  },
+  "length_bucket_evaluation": [
+    {
+      "bucket": "1-3 words (Q1)",
+      "support": 0,
+      "selected_macro_f1": null,
+      "selected_accuracy": null,
+      "baseline_macro_f1": null,
+      "note": "zero_support"
+    },
+    {
+      "bucket": "4-6 words (Q2)",
+      "support": 5,
+      "class_support": {
+        "negative": 5,
+        "positive": 0
+      },
+      "selected_macro_f1": 0.3333,
+      "selected_accuracy": 0.2,
+      "baseline_macro_f1": 0.0,
+      "note": "single_class_only_negative"
+    },
+    {
+      "bucket": "7-13 words (Q3)",
+      "support": 31,
+      "class_support": {
+        "negative": 11,
+        "positive": 20
+      },
+      "selected_macro_f1": 0.6198,
+      "selected_accuracy": 0.6452,
+      "baseline_macro_f1": 0.3922,
+      "note": "ok"
+    },
+    {
+      "bucket": "14+ words (Q4)",
+      "support": 84,
+      "class_support": {
+        "negative": 43,
+        "positive": 41
+      },
+      "selected_macro_f1": 0.591,
+      "selected_accuracy": 0.619,
+      "baseline_macro_f1": 0.328,
+      "note": "ok"
+    }
+  ],
+  "error_analysis": {
+    "selection_rule": "All final_labeled rows categorized into negation, mixed_sentiment, or weak_or_implicit_sentiment; top 5 highest-confidence errors and top 3 high-confidence successes per category sampled deterministically.",
+    "total_errors": 47,
+    "total_correct": 73,
+    "category_counts": {
+      "negation": {
+        "errors": 15,
+        "correct": 21,
+        "reviewed_errors": 5,
+        "reviewed_correct": 3
+      },
+      "mixed_sentiment": {
+        "errors": 7,
+        "correct": 8,
+        "reviewed_errors": 5,
+        "reviewed_correct": 3
+      },
+      "weak_or_implicit_sentiment": {
+        "errors": 25,
+        "correct": 44,
+        "reviewed_errors": 5,
+        "reviewed_correct": 3
+      }
+    },
+    "inspected_errors": {
+      "negation": [
+        {
+          "example_id": 465,
+          "sentence": "shaky close-ups of turkey-on-rolls , stubbly chins , liver spots , red noses and the filmmakers new bobbed do draw easy chuckles but lead nowhere . ",
+          "true_label": "negative",
+          "pred_label": "positive",
+          "score": 0.7206,
+          "score_type": "probability",
+          "word_count": 26,
+          "category": "negation"
+        },
+        {
+          "example_id": 845,
+          "sentence": "despite the evocative aesthetics evincing the hollow state of modern love life , the film never percolates beyond a monotonous whine . ",
+          "true_label": "negative",
+          "pred_label": "positive",
+          "score": 0.7048,
+          "score_type": "probability",
+          "word_count": 22,
+          "category": "negation"
+        },
+        {
+          "example_id": 182,
+          "sentence": "i sympathize with the plight of these families , but the movie does n't do a very good job conveying the issue at hand . ",
+          "true_label": "negative",
+          "pred_label": "positive",
+          "score": 0.6876,
+          "score_type": "probability",
+          "word_count": 25,
+          "category": "negation"
+        },
+        {
+          "example_id": 571,
+          "sentence": "passable entertainment , but it 's the kind of motion picture that wo n't make much of a splash when it 's released , and will not be remembered long afterwards . ",
+          "true_label": "negative",
+          "pred_label": "positive",
+          "score": 0.6785,
+          "score_type": "probability",
+          "word_count": 32,
+          "category": "negation"
+        },
+        {
+          "example_id": 375,
+          "sentence": "we have n't seen such hilarity since say it is n't so ! ",
+          "true_label": "positive",
+          "pred_label": "negative",
+          "score": 0.6706,
+          "score_type": "probability",
+          "word_count": 13,
+          "category": "negation"
+        }
+      ],
+      "mixed_sentiment": [
+        {
+          "example_id": 405,
+          "sentence": "outer-space buffs might love this film , but others will find its pleasures intermittent . ",
+          "true_label": "negative",
+          "pred_label": "positive",
+          "score": 0.7913,
+          "score_type": "probability",
+          "word_count": 15,
+          "category": "mixed_sentiment"
+        },
+        {
+          "example_id": 863,
+          "sentence": "while it 's genuinely cool to hear characters talk about early rap records ( sugar hill gang , etc. ) , the constant referencing of hip-hop arcana can alienate even the savviest audiences . ",
+          "true_label": "negative",
+          "pred_label": "positive",
+          "score": 0.718,
+          "score_type": "probability",
+          "word_count": 34,
+          "category": "mixed_sentiment"
+        },
+        {
+          "example_id": 682,
+          "sentence": "in the end , the movie collapses on its shaky foundation despite the best efforts of director joe carnahan . ",
+          "true_label": "negative",
+          "pred_label": "positive",
+          "score": 0.6831,
+          "score_type": "probability",
+          "word_count": 20,
+          "category": "mixed_sentiment"
+        },
+        {
+          "example_id": 713,
+          "sentence": "corpus collosum -- while undeniably interesting -- wore out its welcome well before the end credits rolled about 45 minutes in . ",
+          "true_label": "negative",
+          "pred_label": "positive",
+          "score": 0.6356,
+          "score_type": "probability",
+          "word_count": 22,
+          "category": "mixed_sentiment"
+        },
+        {
+          "example_id": 805,
+          "sentence": "irwin is a man with enough charisma and audacity to carry a dozen films , but this particular result is ultimately held back from being something greater . ",
+          "true_label": "negative",
+          "pred_label": "positive",
+          "score": 0.6189,
+          "score_type": "probability",
+          "word_count": 28,
+          "category": "mixed_sentiment"
+        }
+      ],
+      "weak_or_implicit_sentiment": [
+        {
+          "example_id": 28,
+          "sentence": "it 's a cookie-cutter movie , a cut-and-paste job . ",
+          "true_label": "negative",
+          "pred_label": "positive",
+          "score": 0.814,
+          "score_type": "probability",
+          "word_count": 10,
+          "category": "weak_or_implicit_sentiment"
+        },
+        {
+          "example_id": 285,
+          "sentence": "k-19 exploits our substantial collective fear of nuclear holocaust to generate cheap hollywood tension . ",
+          "true_label": "negative",
+          "pred_label": "positive",
+          "score": 0.7704,
+          "score_type": "probability",
+          "word_count": 15,
+          "category": "weak_or_implicit_sentiment"
+        },
+        {
+          "example_id": 330,
+          "sentence": "and that leaves a hole in the center of the salton sea . ",
+          "true_label": "negative",
+          "pred_label": "positive",
+          "score": 0.7235,
+          "score_type": "probability",
+          "word_count": 13,
+          "category": "weak_or_implicit_sentiment"
+        },
+        {
+          "example_id": 822,
+          "sentence": "it 's a buggy drag . ",
+          "true_label": "negative",
+          "pred_label": "positive",
+          "score": 0.6942,
+          "score_type": "probability",
+          "word_count": 6,
+          "category": "weak_or_implicit_sentiment"
+        },
+        {
+          "example_id": 448,
+          "sentence": "something akin to a japanese alice through the looking glass , except that it seems to take itself far more seriously . ",
+          "true_label": "positive",
+          "pred_label": "negative",
+          "score": 0.6765,
+          "score_type": "probability",
+          "word_count": 22,
+          "category": "weak_or_implicit_sentiment"
+        }
+      ]
+    },
+    "inspected_successes": {
+      "negation": [
+        {
+          "example_id": 558,
+          "sentence": "although german cooking does not come readily to mind when considering the world 's best cuisine , mostly martha could make deutchland a popular destination for hungry tourists . ",
+          "true_label": "positive",
+          "pred_label": "positive",
+          "score": 0.734,
+          "score_type": "probability",
+          "word_count": 29,
+          "category": "negation"
+        },
+        {
+          "example_id": 128,
+          "sentence": "montias ... pumps a lot of energy into his nicely nuanced narrative and surrounds himself with a cast of quirky -- but not stereotyped -- street characters . ",
+          "true_label": "positive",
+          "pred_label": "positive",
+          "score": 0.7243,
+          "score_type": "probability",
+          "word_count": 28,
+          "category": "negation"
+        },
+        {
+          "example_id": 400,
+          "sentence": "it 's refreshing to see a girl-power movie that does n't feel it has to prove anything . ",
+          "true_label": "positive",
+          "pred_label": "positive",
+          "score": 0.7078,
+          "score_type": "probability",
+          "word_count": 18,
+          "category": "negation"
+        }
+      ],
+      "mixed_sentiment": [
+        {
+          "example_id": 537,
+          "sentence": "a simple , but gritty and well-acted ensemble drama that encompasses a potent metaphor for a country still dealing with its fascist past . ",
+          "true_label": "positive",
+          "pred_label": "positive",
+          "score": 0.8377,
+          "score_type": "probability",
+          "word_count": 24,
+          "category": "mixed_sentiment"
+        },
+        {
+          "example_id": 90,
+          "sentence": "it 's a scattershot affair , but when it hits its mark it 's brilliant . ",
+          "true_label": "positive",
+          "pred_label": "positive",
+          "score": 0.821,
+          "score_type": "probability",
+          "word_count": 16,
+          "category": "mixed_sentiment"
+        },
+        {
+          "example_id": 667,
+          "sentence": "good film , but very glum . ",
+          "true_label": "positive",
+          "pred_label": "positive",
+          "score": 0.7914,
+          "score_type": "probability",
+          "word_count": 7,
+          "category": "mixed_sentiment"
+        }
+      ],
+      "weak_or_implicit_sentiment": [
+        {
+          "example_id": 313,
+          "sentence": "the best film about baseball to hit theaters since field of dreams . ",
+          "true_label": "positive",
+          "pred_label": "positive",
+          "score": 0.8714,
+          "score_type": "probability",
+          "word_count": 13,
+          "category": "weak_or_implicit_sentiment"
+        },
+        {
+          "example_id": 206,
+          "sentence": "an artful , intelligent film that stays within the confines of a well-established genre . ",
+          "true_label": "positive",
+          "pred_label": "positive",
+          "score": 0.8561,
+          "score_type": "probability",
+          "word_count": 15,
+          "category": "weak_or_implicit_sentiment"
+        },
+        {
+          "example_id": 32,
+          "sentence": "a gorgeous , witty , seductive movie . ",
+          "true_label": "positive",
+          "pred_label": "positive",
+          "score": 0.8469,
+          "score_type": "probability",
+          "word_count": 8,
+          "category": "weak_or_implicit_sentiment"
+        }
+      ]
+    }
+  },
+  "official_test_predictions": {
+    "num_predictions": 60,
+    "output_file": "C:\\Users\\Dimas\\Downloads\\nlp\\nlp_projects\\dataset\\Binary Sentiment Classification of Film Review Snippets\\outputs\\smoke\\predictions\\official_test.jsonl",
+    "predicted_class_counts": {
+      "negative": 16,
+      "positive": 44
+    },
+    "labeled_metrics_note": "Official test labels are -1 (unlabeled); all labeled metrics are computed on official validation (final_labeled).",
+    "train_test_overlap_note": "2 normalized keys overlap between raw train and official test; retained in train per protocol and noted when interpreting official test predictions."
+  }
+}
